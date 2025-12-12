@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Gallery Sharing</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📸 Photo Gallery Sharing</h1>
+            <nav>
+                <button id="nav-home" class="nav-btn active">Home</button>
+                <button id="nav-my-albums" class="nav-btn">My Albums</button>
+            </nav>
+        </header>
+
+        <!-- Home View -->
+        <div id="home-view" class="view active">
+            <section class="create-album">
+                <h2>Create New Album</h2>
+                <div class="form-group">
+                    <input 
+                        type="text" 
+                        id="album-name" 
+                        placeholder="Enter album name..." 
+                        maxlength="100"
+                    >
+                    <button id="create-album-btn" class="btn btn-primary">Create Album</button>
+                </div>
+            </section>
+
+            <section class="recent-albums">
+                <h2>Recent Albums</h2>
+                <div id="recent-albums-list" class="albums-grid">
+                    <p class="empty-message">No albums yet. Create one to get started!</p>
+                </div>
+            </section>
+        </div>
+
+        <!-- Album View -->
+        <div id="album-view" class="view">
+            <div class="album-header">
+                <button id="back-btn" class="btn btn-secondary">← Back</button>
+                <h2 id="album-title">Album</h2>
+                <div class="album-actions">
+                    <button id="copy-link-btn" class="btn btn-secondary" title="Copy share link">
+                        🔗 Share
+                    </button>
+                </div>
+            </div>
+
+            <section class="upload-area" id="upload-area">
+                <div class="upload-content">
+                    <p>📁 Drag and drop photos here</p>
+                    <p>or</p>
+                    <button id="select-files-btn" class="btn btn-primary">Select Photos</button>
+                    <input 
+                        type="file" 
+                        id="file-input" 
+                        multiple 
+                        accept="image/*" 
+                        style="display: none;"
+                    >
+                </div>
+            </section>
+
+            <section class="gallery">
+                <h3>Photos</h3>
+                <div id="photos-grid" class="photos-grid">
+                    <p class="empty-message">No photos yet. Upload some to get started!</p>
+                </div>
+            </section>
+        </div>
+
+        <!-- My Albums View -->
+        <div id="my-albums-view" class="view">
+            <div class="view-header">
+                <h2>My Albums</h2>
+            </div>
+            <div id="my-albums-list" class="albums-grid">
+                <p class="empty-message">No albums yet.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+{
+  "59e6b4b8-8a1f-48b6-b019-7a8638ee8b45": {
+    "id": "59e6b4b8-8a1f-48b6-b019-7a8638ee8b45",
+    "name": "one",
+    "created_at": "2025-12-11T22:48:10.116645",
+    "photos": [
+      {
+        "id": "65b42253-5801-4818-8bb5-252ee33fe5dc",
+        "filename": "65b42253-5801-4818-8bb5-252ee33fe5dc.png",
+        "original_name": "Screenshot_2025-11-22_220847.png",
+        "uploaded_at": "2025-12-11T22:48:31.869771"
+      }
+    ]
+  },
+  "db46560d-9855-4cc0-9253-01c79f1068c4": {
+    "id": "db46560d-9855-4cc0-9253-01c79f1068c4",
+    "name": "API Test Album",
+    "created_at": "2025-12-11T22:50:32.315159",
+    "photos": []
+  },
+  "85d923d8-1cc0-44b1-bf78-572350a81e21": {
+    "id": "85d923d8-1cc0-44b1-bf78-572350a81e21",
+    "name": "Test Album",
+    "created_at": "2025-12-12T08:36:24.041160",
+    "photos": []
+  },
+  "ca13bedd-3883-445e-a2a6-ff3e483b46b6": {
+    "id": "ca13bedd-3883-445e-a2a6-ff3e483b46b6",
+    "name": "Vacation Photos",
+    "created_at": "2025-12-12T08:39:10.731025",
+    "photos": []
+  },
+  "85b480b5-db33-407c-865c-edc1f3113aca": {
+    "id": "85b480b5-db33-407c-865c-edc1f3113aca",
+    "name": "Test Album",
+    "created_at": "2025-12-12T08:40:12.471138",
+    "photos": []
+  }
+}
